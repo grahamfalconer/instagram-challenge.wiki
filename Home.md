@@ -18,5 +18,6 @@ cd instagraham
 rails server
 ```
 
-4. You should 
+4. Go to your browser and visit localhost:3000
+  If you see 'yay you're on rails' then the project setup was successful
 
