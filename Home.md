@@ -1,7 +1,7 @@
 # Welcome to the Instagraham
 
 ## Project setup.
-1. cd inside the chosen directory and enter, this will setup template and download and install gems.
+1. cd inside the chosen directory and enter the code below. This will setup template and download and install gems.
    -disclaimer- you must have yarn and node installed on your machine already
 
 ```
